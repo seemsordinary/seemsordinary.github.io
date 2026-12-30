@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why wasn&#x27;t the power on? | Seems Ordinary</title>
+<meta name="description" content="The first ARM chip was running. The meter on its power line read zero.">
+<link rel="canonical" href="https://seemsordinary.github.io/first-arm-chip-power/">
+<meta property="og:title" content="Why wasn&#x27;t the power on? | Seems Ordinary">
+<meta property="og:description" content="The first ARM chip was running. The meter on its power line read zero.">
+<meta property="og:url" content="https://seemsordinary.github.io/first-arm-chip-power/">
+<meta property="og:image" content="https://seemsordinary.github.io/img/first-arm-chip-power.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/toast.png">
+<link rel="alternate" type="application/rss+xml" title="Seems Ordinary" href="../feed.xml">
+<link rel="stylesheet" href="../base.css">
+</head>
+<body>
+<header class="topo"><a class="marca" href="../"><img src="../img/toast.png" alt="" width="48" height="48">Seems Ordinary</a><a class="botao " href="https://www.youtube.com/@SeemsOrdinary?sub_confirmation=1" data-goatcounter-click="subscribe-topo"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#1a1410"/><path d="M11 5.5v9l8-4.5z" fill="#e08a4c"/></svg>Subscribe</a></header>
+<main>
+<h1>Why wasn't the power on?</h1>
+<p class="lead">Cambridge, 1985. The first ARM chip is running a program, and the meter on its power line reads zero. Three people from the company that made it remember three different reasons.</p>
+
+<p class="assistir"><a class="botao grande" href="https://youtu.be/78dQulLV77s" data-goatcounter-click="video-first-arm-chip-power-topo"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#1a1410"/><path d="M11 5.5v9l8-4.5z" fill="#e08a4c"/></svg>Watch the video</a><span>8 minutes, on YouTube</span></p>
+<div class="who" role="group" aria-label="Choose who tells the story">
+<button data-who="furber" aria-pressed="true"><b>Steve Furber</b><span>He hadn't connected it</span></button>
+<button data-who="wilson" aria-pressed="false"><b>Sophie Wilson</b><span>The board had a fault</span></button>
+<button data-who="hauser" aria-pressed="false"><b>Hermann Hauser</b><span>The pin was unconnected</span></button>
+</div>
+
+<div class="palco">
+<figure>
+<svg viewBox="0 0 800 760" role="img" aria-labelledby="svgt" id="cena">
+<title id="svgt">A power supply, a meter reading zero and a circuit board with a chip that is running on its input signals. A magnifying glass marks where the power stops.</title>
+<defs>
+<linearGradient id="gPar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22332b"/><stop offset="1" stop-color="#31473b"/></linearGradient>
+<linearGradient id="gMad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5230"/><stop offset="1" stop-color="#52301d"/></linearGradient>
+<linearGradient id="gCx" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d7466"/><stop offset="1" stop-color="#394c41"/></linearGradient>
+<linearGradient id="gPl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a8f68"/><stop offset="1" stop-color="#256549"/></linearGradient>
+<linearGradient id="gMo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0a468"/><stop offset="1" stop-color="#9c5229"/></linearGradient>
+<clipPath id="cLupa"><circle id="lc" r="80"/></clipPath>
+</defs>
+<g id="mundo"></g>
+<g clip-path="url(#cLupa)"><use href="#mundo" id="zoom"/></g>
+<g id="lupa"><path d="M62 62 L116 116" stroke="#5a3520" stroke-width="24" stroke-linecap="round"/><path d="M58 58 L74 74" stroke="#e08a4c" stroke-width="20"/><circle r="82" fill="none" stroke="#3a2417" stroke-opacity=".45" stroke-width="16"/><circle r="82" fill="none" stroke="url(#gMo)" stroke-width="11"/><path class="brilho" d="M-58 -34 A67 67 0 0 1 -28 -61" fill="none" stroke="#fff3d6" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/></g>
+</svg>
+<div class="acoes"><button id="ligar" aria-pressed="false">Connect the power</button><button id="pausa" aria-pressed="false">Pause</button></div>
+<figcaption><span class="chave move"></span>current flowing &nbsp; <span class="chave para"></span>powered, but nothing flowing<br><span id="nota" aria-live="polite"></span></figcaption>
+</figure>
+
+<div id="versoes">
+<article data-de="furber">
+<h2>He left the supply unconnected</h2>
+<p>Furber was the one measuring. As he tells it, he put the meter into the power line and didn't connect the supply itself.</p>
+<dl><div><dt>When was it?</dt><dd>A few days after the chips arrived. He doesn't think it was day one.</dd></div><div><dt>How did electricity get in?</dt><dd>Through the input pins, then through the small diodes that protect them from static.</dd></div></dl>
+<ul class="fontes" aria-label="Sources"><li><a href="https://rosetta.to/u/computerphile/arm-processor-sowing-the-seeds-of-success-computerphile">Computerphile, 2015 (automatic transcript)</a></li><li><a href="https://web.archive.org/web/2020id_/https://sounds.bl.uk/related-content/TRANSCRIPTS/021T-C1379X0078XX-0000A0.pdf">British Library interview, p. 154</a></li></ul>
+</article>
+<article data-de="wilson">
+<h2>The board wasn't passing power on</h2>
+<p>Wilson, who designed the chip with Furber, says the development board had a fault and sent the chip no current.</p>
+<dl><div><dt>When was it?</dt><dd>She gives no day in this interview.</dd></div><div><dt>How did electricity get in?</dt><dd>It leaked in from the logic circuits around the chip.</dd></div></dl>
+<ul class="fontes" aria-label="Sources"><li><a href="https://www.theregister.com/2012/05/03/unsung_heroes_of_tech_arm_creators_sophie_wilson_and_steve_furber/?page=3">The Register, 2012, third page</a></li></ul>
+</article>
+<article data-de="hauser">
+<h2>The power pin was found unconnected</h2>
+<p>Hauser, who co-founded the company, says they looked and found the chip's power pin wasn't connected. He doesn't say why.</p>
+<dl><div><dt>When was it?</dt><dd>He tells it straight after the champagne, as if it were the same day.</dd></div><div><dt>How did electricity get in?</dt><dd>It leaked in through the other pins.</dd></div></dl>
+<ul class="fontes" aria-label="Sources"><li><a href="https://archive.computerhistory.org/resources/access/text/2015/04/102739951-05-01-acc.pdf">Computer History Museum, 2014, p. 32</a></li><li><a href="https://archivesit.org.uk/wp-content/uploads/2018/06/AIT-048-Hermann-Hauser-transcript-for-web.pdf">Archives of IT, 2018, p. 16</a></li></ul>
+</article>
+</div>
+</div>
+
+<section class="video"><a class="capa" href="https://youtu.be/78dQulLV77s" data-goatcounter-click="video-first-arm-chip-power"><img src="../img/first-arm-chip-power.jpg" width="1280" height="720" alt="Watch on YouTube: This Chip Shouldn&#x27;t Have Been Running"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#1a1410"/><path d="M11 5.5v9l8-4.5z" fill="#fff6e4"/></svg></a><div><h2>This Chip Shouldn&#x27;t Have Been Running</h2><p>A small team, a one-watt limit, and a chip whose descendants ended up in phones. 8 minutes, with its sources listed.</p><a class="botao grande" href="https://youtu.be/78dQulLV77s" data-goatcounter-click="video-first-arm-chip-power"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#1a1410"/><path d="M11 5.5v9l8-4.5z" fill="#e08a4c"/></svg>Watch on YouTube</a></div></section>
+
+<section class="fim">
+<h2>How a chip runs with its power unconnected</h2>
+<p>A chip's input pins are there to carry signals, not to feed it. Each one is usually guarded by a diode, a part that lets electricity through in one direction only. Its job is to steer a sudden spark away from the delicate circuits and into the chip's power rail.</p>
+<p>On a normal day the rail is already full, so that door stays shut. Leave the supply unconnected and the rail is empty. Now an ordinary signal is strong enough to push the door open. That, Furber says, is what was feeding the chip. (<a href="https://web.archive.org/web/2020id_/https://sounds.bl.uk/related-content/TRANSCRIPTS/021T-C1379X0078XX-0000A0.pdf">British Library, p. 154</a>; <a href="https://rosetta.to/u/computerphile/arm-processor-sowing-the-seeds-of-success-computerphile">Computerphile</a>)</p>
+</section>
+
+<figure class="solta">
+<svg viewBox="0 0 800 580" role="img" aria-labelledby="pt" id="pino"><title id="pt">Inside the chip: signals arrive from the left and push through a one-way door into the power rail, which feeds the rest of the chip. The meter outside reads zero while the supply is unconnected.</title></svg>
+<div class="acoes"><button id="pf">Connect the supply</button><button id="ps">Stop the signals</button><button id="pp" aria-pressed="false">Pause</button></div>
+<figcaption><span id="pn" aria-live="polite"></span> Drawing, not to scale.</figcaption>
+</figure>
+
+<section class="fim junto">
+<p>It worked because this chip needed so little. The team wanted to stay under one watt, and Furber says it came in under a tenth of that. (<a href="https://web.archive.org/web/2020id_/https://sounds.bl.uk/related-content/TRANSCRIPTS/021T-C1379X0078XX-0000A0.pdf">British Library, p. 154</a>) It wasn't a one-off trick, either. Texas Instruments describes the same effect in some of its own chips. (<a href="https://www.ti.com/lit/pdf/slaa689">TI application note</a>)</p>
+</section>
+
+<section class="fim">
+<h2>So which day was it?</h2>
+<p>Furber and Wilson both say the first chips came back on 26 April 1985 and were soon running BASIC. The zero reading is harder to place.</p>
+</section>
+
+<div class="tempo" id="tempo">
+<div class="cab" aria-hidden="true"><span></span><span class="d1">The first day</span><span class="d2">A few days later</span></div>
+<section><h3>Steve Furber</h3><ol><li>Chips arrive in the morning</li><li>After small fixes to the test card, BASIC runs by the afternoon</li><li>Champagne</li><li class="zero depois"><b>Meter reads zero</b> A few days later, he thinks</li></ol><p><a href="https://archive.computerhistory.org/resources/access/text/2012/05/102746196-05-01-acc.pdf">Computer History Museum, p. 15 and 16</a>; <a href="https://rosetta.to/u/computerphile/arm-processor-sowing-the-seeds-of-success-computerphile">Computerphile</a></p></section>
+<section><h3>Sophie Wilson</h3><ol><li>Chips arrive on 26 April</li><li>BASIC runs and prints pi</li><li>Champagne</li><li class="zero sem"><b>Meter reads zero</b> She gives no day</li></ol><p><a href="https://archive.computerhistory.org/resources/access/text/2012/06/102746190-05-01-acc.pdf">Computer History Museum, p. 3 and 23</a>; <a href="https://www.theregister.com/2012/05/03/unsung_heroes_of_tech_arm_creators_sophie_wilson_and_steve_furber/?page=3">The Register, 2012</a></p></section>
+<section><h3>Hermann Hauser</h3><ol><li>The chip goes in and doesn't work</li><li>Two hours later, it does</li><li>Champagne</li><li class="zero"><b>Meter reads zero</b> Next thing in his story</li></ol><p><a href="https://archive.computerhistory.org/resources/access/text/2015/04/102739951-05-01-acc.pdf">Computer History Museum, p. 32</a></p></section>
+</div>
+
+<section class="fim">
+<p>Even the first words on the screen are disputed. A <a href="https://www.computinghistory.org.uk/det/5440/First-ARM-Processor-Powered-Up/">museum page</a> has Furber remembering “Hello World, I am ARM”. Hauser tells it almost the same way. Wilson laughed that off <a href="https://www.theregister.com/2025/04/29/arm_40/">in 2025</a>: what the screen showed, she said, was pi.</p>
+</section>
+
+<section class="fim">
+<h2>One mistake, seen from two sides?</h2>
+<p>Hauser adds a detail that may matter. To measure a chip's power back then, he says, you bent its power leg up and put the meter in the gap. (<a href="https://archive.computerhistory.org/resources/access/text/2015/04/102739951-05-01-acc.pdf">p. 32</a>) He remembers finding the leg already unconnected. But forget one connection while doing exactly that job, and you end up with the same thing: a power pin joined to nothing.</p>
+<p>If so, Furber and Hauser could be describing the same slip. That is our guess. Neither of them says it.</p>
+</section>
+
+<section class="fim">
+<h2>How the story changed as it spread</h2>
+<p>The Register's <a href="https://www.theregister.com/2012/05/03/unsung_heroes_of_tech_arm_creators_sophie_wilson_and_steve_furber/?page=3">2012 article</a> gives Wilson's version: a fault on the board. <a href="https://hackaday.com/2018/05/08/sophie-wilson-arm-and-how-making-things-simpler-made-them-faster-more-efficient/">Hackaday, in 2018,</a> has Furber doing the measuring but keeps the faulty board, which isn't how he tells it. And <a href="https://www.theregister.com/2020/04/27/arm_35_year_anniversary/">The Register, in 2020,</a> moves everything to the moment the first chip was plugged in.</p>
+</section>
+
+<section class="fim">
+<h2>What we can't tell you</h2>
+<p><strong>Which version is right.</strong> These are memories, told decades later. We found no document from 1985 that settles it.</p>
+<p><strong>Whether “leakage” and “protection diodes” are rival explanations.</strong> They may be two names for the same thing. That is our reading, not something any of the three says.</p>
+<p><strong>Exactly how little power it used.</strong> Furber says under a tenth of a watt. The Centre for Computing History puts it at around 120 milliwatts, a little above that, <a href="https://www.theregister.com/2025/04/29/arm_40/">according to The Register</a>.</p>
+<p>What all three do agree on: the supply wasn't reaching the chip, and the chip ran anyway. It wasn't running on nothing. Electricity was getting in by another route.</p>
+</section>
+
+<section class="fim">
+<h2>Were you there?</h2>
+<p>If you worked at Acorn in 1985, or know of a lab note, a photo or a signed champagne bottle that could settle this, write to <a href="mailto:antony.seemsordinary@gmail.com">antony.seemsordinary@gmail.com</a>. We'll add it here, with the date and your name if you want it.</p>
+</section>
+</main><section class="canal"><div><img src="../img/toast.png" alt="" width="170" height="170"><div><h2>Something ordinary, every episode</h2><p>Seems Ordinary is a YouTube channel. Each video takes something you use without a second thought and tells the true story of the science inside it.</p><a class="botao grande" href="https://www.youtube.com/@SeemsOrdinary?sub_confirmation=1" data-goatcounter-click="subscribe-canal"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#0b3b3a"/><path d="M11 5.5v9l8-4.5z" fill="#fff6e4"/></svg>Subscribe on YouTube</a></div></div></section>
+<footer class="pe"><p>Found a mistake? Write to <a href="mailto:antony.seemsordinary@gmail.com">antony.seemsordinary@gmail.com</a>. <a href="https://antonioepichin.github.io/seems-ordinary/privacy.html">Privacy</a></p><p>This site counts visits with GoatCounter, without cookies.</p></footer>
+<script src="figura.js"></script><script src="pino.js"></script>
+<script data-goatcounter="https://seemsordinary.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
